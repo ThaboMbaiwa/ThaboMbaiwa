@@ -2,7 +2,7 @@
 <h3 align="center">Computer Systems Engineering Graduate | Full-Stack Developer from Botswana 🇧🇼</h3>
 
 ### 👨‍💻 About Me
-- 🎓 Completed **Computer Systems Engineering** (awaiting results)
+- 🎓 Completed **BSc (Hons) Computer Systems Engineering** 
 - 💻 Focused on **full-stack development and software engineering**
 - 📍 Based in Botswana
 - 📫 How to reach me: **thabombaiwa4@gmail.com**
